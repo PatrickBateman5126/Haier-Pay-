@@ -1,0 +1,6 @@
+{
+  "name": "လစာတွက်စက်",
+  "description": "Haier Electronic (Thailand) 15-day period salary calculator with OT, shift allowances, records history, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
